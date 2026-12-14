@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreams Within Dreams · Bradley Koch</title>
+    <meta name="description" content="Why Inception is my favorite movie, and what neuroscience says about dreams.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+    <!-- My own stylesheet, written from scratch (no Bootstrap on this page) -->
+    <link rel="stylesheet" type="text/css" href="../styles/scratch.css">
+</head>
+<body id="top">
+
+    <!-- Div 1: sticky navigation bar -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <a class="back-link" href="../index.html">&larr; Back to my portfolio</a>
+            <div class="topbar-links">
+                <a href="../resume.html">Resume</a>
+                <a href="lifeinweeks.html">Life in Weeks app</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Div 2: hero, with an absolutely positioned totem badge inside it -->
+    <div class="hero">
+        <div class="hero-text">
+            <p class="kicker">A from-scratch page by Bradley Koch</p>
+            <h1>Dreams within dreams</h1>
+            <p class="hero-sub">Why <em>Inception</em> is my favorite movie, and what real neuroscience says about the parts Christopher Nolan made up.</p>
+            <div class="jump">
+                <span>Jump to:</span>
+                <a href="#levels">The dream levels</a>
+                <a href="#brain">Your brain on dreams</a>
+                <a href="#trailer">The trailer</a>
+                <a href="#data">Sleep data</a>
+            </div>
+        </div>
+        <div class="totem-badge">
+            <img src="../images/totem.svg" alt="Illustration of Cobb's spinning top totem" width="120" height="120">
+            <span>Still spinning?</span>
+        </div>
+    </div>
+
+    <!-- Div 3: two-column layout (content + sticky sidebar) -->
+    <div class="layout">
+
+        <div class="content">
+
+            <div class="card" id="levels">
+                <h2>The rules of the dream</h2>
+                <p>Cobb's team pulls off the inception by stacking dreams inside dreams. Every level down, the brain runs faster, so time stretches out. Here's how the heist breaks down, level by level:</p>
+
+                <ol class="levels">
+                    <li>
+                        <strong>Level 1: the rainy city</strong>
+                        <ul>
+                            <li>Dreamer: Yusuf, the chemist</li>
+                            <li>Time scale: about 1 week for every 10 hours on the plane</li>
+                            <li>The kick: the van flying off the bridge</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Level 2: the hotel</strong>
+                        <ul>
+                            <li>Dreamer: Arthur, the point man</li>
+                            <li>Time scale: about 6 months</li>
+                            <li>The kick: the elevator blast, timed to the van's fall</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Level 3: the snow fortress</strong>
+                        <ul>
+                            <li>Dreamer: Eames, the forger</li>
+                            <li>Time scale: about 10 years</li>
+                            <li>The kick: defibrillator jolt, then the fortress explodes</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Limbo</strong>
+                        <ul>
+                            <li>Raw, unbuilt dream space shared by everyone under</li>
+                            <li>Time scale: decades, which is why Cobb and Mal grew old there</li>
+                            <li>The only way out: dying in the dream, or a kick strong enough to reach you</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <figure class="figure">
+                    <img src="../images/dream-levels.svg" alt="Staircase diagram of the dream levels: 10 hours on the plane becomes 1 week, 6 months, 10 years, then decades in limbo" width="880" height="520">
+                    <figcaption>Every level runs roughly 20 times slower than the one above it. Diagram I made for this page.</figcaption>
+                </figure>
+            </div>
+
+            <div class="card" id="brain">
+                <h2>Your brain on dreams</h2>
+                <p>Nolan bent a lot of real science to build the movie. Here's what holds up and what doesn't:</p>
+
+                <div class="fact-grid">
+                    <div class="fact real">
+                        <span class="badge">Real</span>
+                        <h3>Dreams feel logical while you're in them</h3>
+                        <p>During REM sleep, the prefrontal cortex (your brain's fact-checker) quiets down. That's why a melting city feels normal until you wake up, just like Ariadne's Paris folding in half.</p>
+                    </div>
+                    <div class="fact real">
+                        <span class="badge">Real</span>
+                        <h3>You cycle through sleep stages all night</h3>
+                        <p>Sleep runs in cycles of about 90 minutes, and the REM stretches where vivid dreaming happens get longer toward morning.</p>
+                    </div>
+                    <div class="fact real">
+                        <span class="badge">Real</span>
+                        <h3>Your body is paralyzed while you dream</h3>
+                        <p>REM sleep switches off most of your muscles so you don't act out your dreams. In the movie, that's why the team can't move on the plane while they're under.</p>
+                    </div>
+                    <div class="fact myth">
+                        <span class="badge">Made up</span>
+                        <h3>Time runs 20 times faster in a dream</h3>
+                        <p>Lucid dreamers in sleep labs can signal with their eye movements, and those studies show dream time runs about as fast as real time, sometimes slower. The time dilation is pure Nolan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" id="trailer">
+                <h2>Watch the trailer</h2>
+                <p>If you've never seen it, this is your sign. If you have, it still hits.</p>
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/YoHD9XEInc0" title="Inception (2010) official trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="card" id="data">
+                <h2>What real sleep looks like</h2>
+                <p>Here's a live, interactive Tableau dashboard on sleep efficiency: sleep schedules by gender, how much of the night is deep sleep, and how that shifts across the week. Hover and click around.</p>
+                <div class="tableau-wrap">
+                    <tableau-viz id="sleepViz" src="https://public.tableau.com/views/DashboardWeekDay4-SleepEfficiency/Dashboard1" width="100%" height="820" toolbar="bottom" hide-tabs></tableau-viz>
+                </div>
+                <p class="credit">Dashboard by <a href="https://public.tableau.com/app/profile/sherina.mahtani/viz/DashboardWeekDay4-SleepEfficiency/Dashboard1" target="_blank" rel="noopener">Sherina Mahtani on Tableau Public</a>.</p>
+            </div>
+
+        </div>
+
+        <!-- Sidebar: sticky "on this page" box -->
+        <div class="sidebar">
+            <div class="side-box">
+                <p class="side-title">On this page</p>
+                <ul>
+                    <li><a href="#levels">The rules of the dream</a></li>
+                    <li><a href="#brain">Your brain on dreams</a></li>
+                    <li><a href="#trailer">Watch the trailer</a></li>
+                    <li><a href="#data">What real sleep looks like</a></li>
+                </ul>
+            </div>
+            <div class="side-box app-box">
+                <p class="side-title">Built with AI</p>
+                <p>My Life in Weeks: every week of your life on one live grid.</p>
+                <a class="app-link" href="lifeinweeks.html">Open the app &rarr;</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Div 4: footer -->
+    <div class="footer">
+        <p>Made from a blank HTML file by Bradley Koch for IS 201.</p>
+        <p class="footer-links">
+            <a href="../index.html">Portfolio home</a>
+            <a href="../resume.html">Resume</a>
+            <a href="lifeinweeks.html">Life in Weeks app</a>
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </div>
+
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>

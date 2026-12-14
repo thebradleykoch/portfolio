@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-labelledby="t d">
+<title id="t">Dream levels in Inception</title>
+<desc id="d">A staircase diagram of the five dream levels in Inception. Each level down runs about 20 times slower: 10 hours on the plane becomes 1 week, then 6 months, then 10 years, then decades in limbo.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A33"/><stop offset="1" stop-color="#070A14"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="880" height="520" rx="24" fill="url(#bg)"/>
+<text x="40" y="56" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Going deeper slows time down</text>
+<text x="40" y="84" fill="#9AA6C2" font-family="Helvetica, Arial, sans-serif" font-size="15">Each level is about 20× slower than the one above it</text>
+<rect x="40" y="116" width="560" height="60" rx="12" fill="#9FB4D9" fill-opacity="0.12" stroke="#9FB4D9" stroke-opacity="0.55"/>
+<rect x="40" y="116" width="6" height="60" rx="3" fill="#9FB4D9"/>
+<text x="64" y="142" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Reality</text>
+<text x="64" y="163" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">The plane to Los Angeles</text>
+<text x="580" y="153" text-anchor="end" fill="#9FB4D9" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">10 hours</text>
+<path d="M68 180 V190 H120" fill="none" stroke="#5B6786" stroke-width="2" stroke-linecap="round"/>
+<rect x="96" y="192" width="560" height="60" rx="12" fill="#7FA7F2" fill-opacity="0.12" stroke="#7FA7F2" stroke-opacity="0.55"/>
+<rect x="96" y="192" width="6" height="60" rx="3" fill="#7FA7F2"/>
+<text x="120" y="218" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Level 1</text>
+<text x="120" y="239" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Rainy city · Yusuf's dream</text>
+<text x="636" y="229" text-anchor="end" fill="#7FA7F2" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">1 week</text>
+<path d="M124 256 V266 H176" fill="none" stroke="#5B6786" stroke-width="2" stroke-linecap="round"/>
+<rect x="152" y="268" width="560" height="60" rx="12" fill="#6F8FF0" fill-opacity="0.12" stroke="#6F8FF0" stroke-opacity="0.55"/>
+<rect x="152" y="268" width="6" height="60" rx="3" fill="#6F8FF0"/>
+<text x="176" y="294" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Level 2</text>
+<text x="176" y="315" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Hotel · Arthur's dream</text>
+<text x="692" y="305" text-anchor="end" fill="#6F8FF0" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">6 months</text>
+<path d="M180 332 V342 H232" fill="none" stroke="#5B6786" stroke-width="2" stroke-linecap="round"/>
+<rect x="208" y="344" width="560" height="60" rx="12" fill="#8E7CF2" fill-opacity="0.12" stroke="#8E7CF2" stroke-opacity="0.55"/>
+<rect x="208" y="344" width="6" height="60" rx="3" fill="#8E7CF2"/>
+<text x="232" y="370" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Level 3</text>
+<text x="232" y="391" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Snow fortress · Eames's dream</text>
+<text x="748" y="381" text-anchor="end" fill="#8E7CF2" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">10 years</text>
+<path d="M236 408 V418 H288" fill="none" stroke="#5B6786" stroke-width="2" stroke-linecap="round"/>
+<rect x="264" y="420" width="560" height="60" rx="12" fill="#F5B544" fill-opacity="0.12" stroke="#F5B544" stroke-opacity="0.55"/>
+<rect x="264" y="420" width="6" height="60" rx="3" fill="#F5B544"/>
+<text x="288" y="446" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Limbo</text>
+<text x="288" y="467" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Unbuilt dream space</text>
+<text x="804" y="457" text-anchor="end" fill="#F5B544" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Decades</text>
+<g transform="translate(790 120)"><ellipse cx="0" cy="250" rx="34" ry="7" fill="#000" opacity=".45"/><path d="M0 248 L-30 196 Q0 176 30 196 Z" fill="#C9D3E6"/><path d="M-30 196 Q0 176 30 196 Q0 214 -30 196Z" fill="#E9EEF7"/><rect x="-3" y="160" width="6" height="30" rx="3" fill="#C9D3E6"/></g>
+<text x="40" y="496" fill="#6D7894" font-family="Helvetica, Arial, sans-serif" font-size="12">Diagram by Bradley Koch · times from the film</text>
+</svg>
