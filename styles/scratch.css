@@ -335,10 +335,17 @@ a:focus-visible {
 }
 
 .tableau-wrap {
+    position: relative;
     background-color: #FFFFFF;
     border-radius: 16px;
-    overflow-x: auto;
-    min-height: 400px;
+    overflow: hidden;
+}
+
+.tableau-wrap tableau-viz {
+    display: block;
+    width: 1400px;
+    height: 1030px;
+    transform-origin: 0 0;
 }
 
 .credit {

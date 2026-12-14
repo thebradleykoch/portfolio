@@ -158,9 +158,9 @@
             <h2>What real sleep looks like</h2>
             <p>Here's a live, interactive Tableau dashboard on sleep efficiency: sleep schedules by gender, how much of the night is deep sleep, and how that shifts across the week. Hover and click around.</p>
             <div class="tableau-wrap">
-                <tableau-viz id="sleepViz" src="https://public.tableau.com/views/DashboardWeekDay4-SleepEfficiency/Dashboard1" width="100%" height="880" toolbar="bottom" hide-tabs></tableau-viz>
+                <tableau-viz id="sleepViz" src="https://public.tableau.com/views/DashboardWeekDay4-SleepEfficiency/Dashboard1" width="1400" height="1030" toolbar="bottom" hide-tabs></tableau-viz>
             </div>
-            <p class="credit">Dashboard by <a href="https://public.tableau.com/app/profile/sherina.mahtani/viz/DashboardWeekDay4-SleepEfficiency/Dashboard1" target="_blank" rel="noopener">Sherina Mahtani on Tableau Public</a>.</p>
+            <p class="credit">The dashboard is built at 1400 × 1000, so it scales down to fit your screen (best viewed on a laptop). Dashboard by <a href="https://public.tableau.com/app/profile/sherina.mahtani/viz/DashboardWeekDay4-SleepEfficiency/Dashboard1" target="_blank" rel="noopener">Sherina Mahtani on Tableau Public</a>.</p>
         </div>
     </div>
 
@@ -176,5 +176,17 @@
     </div>
 
     <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+    <script>
+        // Scale the fixed-size (1400 x 1030) Tableau dashboard down to fit its card
+        function fitViz() {
+            var wrap = document.querySelector('.tableau-wrap');
+            var viz = document.getElementById('sleepViz');
+            var scale = Math.min(1, wrap.clientWidth / 1400);
+            viz.style.transform = 'scale(' + scale + ')';
+            wrap.style.height = (1030 * scale) + 'px';
+        }
+        fitViz();
+        window.addEventListener('resize', fitViz);
+    </script>
 </body>
 </html>
