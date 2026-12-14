@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-labelledby="t d">
 <title id="t">Dream levels in Inception</title>
-<desc id="d">A staircase diagram of the five dream levels in Inception. Each level down runs about 20 times slower: 10 hours on the plane becomes 1 week, then 6 months, then 10 years, then decades in limbo.</desc>
+<desc id="d">A staircase diagram of the five dream levels in Inception. Each level down stretches time about 20 times further: 10 hours on the plane becomes 1 week, then 6 months, then 10 years, then decades in limbo.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A33"/><stop offset="1" stop-color="#070A14"/></linearGradient>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
 <rect width="880" height="520" rx="24" fill="url(#bg)"/>
-<text x="40" y="56" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Going deeper slows time down</text>
-<text x="40" y="84" fill="#9AA6C2" font-family="Helvetica, Arial, sans-serif" font-size="15">Each level is about 20× slower than the one above it</text>
+<text x="40" y="56" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Going deeper stretches time out</text>
+<text x="40" y="84" fill="#9AA6C2" font-family="Helvetica, Arial, sans-serif" font-size="15">Each level down, time stretches about 20× further</text>
 <rect x="40" y="116" width="560" height="60" rx="12" fill="#9FB4D9" fill-opacity="0.12" stroke="#9FB4D9" stroke-opacity="0.55"/>
 <rect x="40" y="116" width="6" height="60" rx="3" fill="#9FB4D9"/>
 <text x="64" y="142" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Reality</text>
