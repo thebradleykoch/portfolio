@@ -327,11 +327,17 @@ a:focus-visible {
     border: 0;
 }
 
-/* Tableau */
+/* Tableau (full-width section below the two columns) */
+.wide {
+    max-width: 1160px;
+    margin: -24px auto 0;
+    padding: 0 24px 48px;
+}
+
 .tableau-wrap {
     background-color: #FFFFFF;
     border-radius: 16px;
-    overflow: hidden;
+    overflow-x: auto;
     min-height: 400px;
 }
 
@@ -455,6 +461,7 @@ a:focus-visible {
     }
 
     .layout,
+    .wide,
     .topbar-inner {
         padding-left: 16px;
         padding-right: 16px;

@@ -130,15 +130,6 @@
                 </div>
             </div>
 
-            <div class="card" id="data">
-                <h2>What real sleep looks like</h2>
-                <p>Here's a live, interactive Tableau dashboard on sleep efficiency: sleep schedules by gender, how much of the night is deep sleep, and how that shifts across the week. Hover and click around.</p>
-                <div class="tableau-wrap">
-                    <tableau-viz id="sleepViz" src="https://public.tableau.com/views/DashboardWeekDay4-SleepEfficiency/Dashboard1" width="100%" height="820" toolbar="bottom" hide-tabs></tableau-viz>
-                </div>
-                <p class="credit">Dashboard by <a href="https://public.tableau.com/app/profile/sherina.mahtani/viz/DashboardWeekDay4-SleepEfficiency/Dashboard1" target="_blank" rel="noopener">Sherina Mahtani on Tableau Public</a>.</p>
-            </div>
-
         </div>
 
         <!-- Sidebar: sticky "on this page" box -->
@@ -161,7 +152,19 @@
 
     </div>
 
-    <!-- Div 4: footer -->
+    <!-- Div 4: full-width section so the Tableau dashboard has room -->
+    <div class="wide">
+        <div class="card" id="data">
+            <h2>What real sleep looks like</h2>
+            <p>Here's a live, interactive Tableau dashboard on sleep efficiency: sleep schedules by gender, how much of the night is deep sleep, and how that shifts across the week. Hover and click around.</p>
+            <div class="tableau-wrap">
+                <tableau-viz id="sleepViz" src="https://public.tableau.com/views/DashboardWeekDay4-SleepEfficiency/Dashboard1" width="100%" height="880" toolbar="bottom" hide-tabs></tableau-viz>
+            </div>
+            <p class="credit">Dashboard by <a href="https://public.tableau.com/app/profile/sherina.mahtani/viz/DashboardWeekDay4-SleepEfficiency/Dashboard1" target="_blank" rel="noopener">Sherina Mahtani on Tableau Public</a>.</p>
+        </div>
+    </div>
+
+    <!-- Div 5: footer -->
     <div class="footer">
         <p>Made from a blank HTML file by Bradley Koch for IS 201.</p>
         <p class="footer-links">
