@@ -20,13 +20,14 @@ html,body{background:#08080C}
 body{margin:0;padding:16px;color:#fff;font:16px/1.5 Inter,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 @media(max-width:480px){body{padding:8px}}
 a{color:#A9C8FF}
-.wrap{max-width:616px}
+.wrap{max-width:616px;margin:0 auto}
+@media(min-width:700px){body{padding:32px 16px 48px}}
 .topnav{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0 0 16px;font:500 14px/20px Inter,sans-serif}
 .topnav a{color:#A9A9B8;text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:8px 0}
 .topnav a:hover{color:#fff}
 .topnav a:focus-visible{outline:2px solid rgba(255,255,255,.6);outline-offset:2px;border-radius:6px}
 .stage{position:relative;width:100%}
-.poster{position:absolute;top:0;left:0;transform-origin:0 0;width:616px;padding:52px 56px 56px;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;gap:24px;font-family:Inter,sans-serif;background:#08080C}
+.poster{position:absolute;top:0;left:0;transform-origin:0 0;width:616px;padding:52px 56px 56px;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;gap:24px;font-family:Inter,sans-serif;background:#111119;border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 24px 48px -24px rgba(0,0,0,.9)}
 
 .eyebrow{font:600 10px/16px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6B6B7A}
 h1{margin:0;font:800 36px/44px Manrope,sans-serif;letter-spacing:-.02em;color:#fff}
@@ -216,8 +217,8 @@ h1{margin:0;font:800 36px/44px Manrope,sans-serif;letter-spacing:-.02em;color:#f
 <script>
 {
 const THEMES = {
-  blue:  { k: ['#6938EF', '#2E90FA', '#67E3F9'], ic: ['#A48AFB', '#53B1FD', '#67E3F9'], bg: 'radial-gradient(140% 90% at 0% 0%, #1B2150 0%, #0E1128 35%, #08080C 75%)' },
-  lambo: { k: ['#8A4A16', '#F07A28', '#F5D58A'], ic: ['#E0955A', '#F7964F', '#F5D58A'], bg: 'radial-gradient(140% 90% at 0% 0%, #3A2410 0%, #1A1009 35%, #08080C 75%)' }
+  blue:  { k: ['#6938EF', '#2E90FA', '#67E3F9'], ic: ['#A48AFB', '#53B1FD', '#67E3F9'], bg: 'radial-gradient(140% 90% at 0% 0%, #1B2150 0%, #10142C 35%, #111119 75%)' },
+  lambo: { k: ['#8A4A16', '#F07A28', '#F5D58A'], ic: ['#E0955A', '#F7964F', '#F5D58A'], bg: 'radial-gradient(140% 90% at 0% 0%, #3A2410 0%, #1C130C 35%, #111119 75%)' }
 };
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const DEFAULT = { name: 'Bradley', full: 'Bradley Koch', y: 1997, m: 0, d: 8 };
