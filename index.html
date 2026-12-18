@@ -133,20 +133,32 @@
         <div class="eyebrow">Projects</div>
         <h2>Things I've built</h2>
         <p class="lead-muted mb-4">A side project I built with AI (and kept pushing until it felt right), plus the planning work I'm training on.</p>
-        <div class="row g-3">
+        <div class="row g-3 align-items-start">
           <div class="col-md-7">
             <a class="glass card-pad card-link h-100" href="html/lifeinweeks.html">
-              <div class="weeks-thumb" id="weeksThumb" aria-hidden="true"></div>
               <span class="tag mb-2">Web app</span>
-              <h3>My Life in Weeks</h3>
+              <h3 class="card-title-lg">My Life in Weeks</h3>
               <p>Every week of an 80-year life on one screen. It ticks forward on its own, and you can plug in anyone's birthday to see theirs.</p>
+              <div class="liw" aria-hidden="true">
+                <div class="liw-top">
+                  <div>
+                    <div class="liw-eyebrow">Bradley Koch · Est. Jan 8, 1997</div>
+                    <div class="liw-title">My life in weeks</div>
+                  </div>
+                  <div class="liw-stat"><b id="liwLived">–</b> / 4,000 weeks lived</div>
+                </div>
+                <div class="liw-track"><i id="liwBar"></i></div>
+                <div class="liw-head"><span>Age</span><span>Week 1</span><span>52</span></div>
+                <div class="liw-grid" id="liwGrid"></div>
+                <div class="liw-legend"><span><i class="lv"></i>Lived</span><span><i class="nw"></i>This week</span><span><i class="ah"></i>Still ahead</span></div>
+              </div>
               <span class="go">Open the app <svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="M3 11.99h18m0 0l-7-7m7 6.99l-7 7"/></svg></span>
             </a>
           </div>
           <div class="col-md-5">
-            <a class="glass card-pad card-link h-100" href="resume.html#emoney">
+            <a class="glass card-pad card-link" href="resume.html#emoney">
               <span class="tag mb-2">Coursework</span>
-              <h3>Financial plans in eMoney</h3>
+              <h3 class="card-title-lg">Financial plans in eMoney</h3>
               <p>6+ client profiles built in eMoney, each one stress-tested with Monte Carlo scenario analysis to see how the plan holds up.</p>
               <span class="go">See it on my resume <svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="M3 11.99h18m0 0l-7-7m7 6.99l-7 7"/></svg></span>
             </a>
@@ -197,20 +209,32 @@
       });
     });
 
-    // Mini life-in-weeks grid on the project card: 8 rows x 26 = 208 cells, about 37% lived
+    // Life in Weeks teaser: the real grid (ages 0–34), live from today's date
     (function () {
-      var el = document.getElementById('weeksThumb'), lived = 76, html = '';
       var stops = [[105, 56, 239], [46, 144, 250], [103, 227, 249]];
       function mix(t) {
         var s = t < .5 ? 0 : 1, u = t < .5 ? t / .5 : (t - .5) / .5, a = stops[s], b = stops[s + 1];
         return 'rgb(' + [0, 1, 2].map(function (i) { return Math.round(a[i] + (b[i] - a[i]) * u); }).join(',') + ')';
       }
-      for (var i = 0; i < 208; i++) {
-        if (i < lived) html += '<i style="background:' + mix(i / lived) + '"></i>';
-        else if (i === lived) html += '<i style="background:#fff;box-shadow:0 0 6px rgba(103,227,249,.8)"></i>';
-        else html += '<i></i>';
+      var DAY = 864e5, now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      var bday = function (r) { return Date.UTC(1997 + r, 0, 8); };
+      var age = now.getFullYear() - 1997; if (today < bday(age)) age--;
+      var cur = age * 52 + Math.min(51, Math.floor((today - bday(age)) / DAY / 7));
+      var weeks = Math.floor((today - bday(0)) / DAY / 7);
+      document.getElementById('liwLived').textContent = weeks.toLocaleString('en-US');
+      document.getElementById('liwBar').style.width = (weeks / 4000 * 100) + '%';
+      var html = '';
+      for (var r = 0; r < 35; r++) {
+        html += '<div class="liw-row"><span class="liw-age">' + (r % 10 === 0 ? r : '') + '</span><div class="liw-cells">';
+        for (var w = 0; w < 52; w++) {
+          var i = r * 52 + w;
+          if (i < cur) html += '<i style="background:' + mix(i / cur) + '"></i>';
+          else if (i === cur) html += '<i class="now"></i>';
+          else html += '<i></i>';
+        }
+        html += '</div></div>';
       }
-      el.innerHTML = html;
+      document.getElementById('liwGrid').innerHTML = html;
     })();
   </script>
 </body>
