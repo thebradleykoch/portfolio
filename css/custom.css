@@ -205,7 +205,7 @@ a { text-underline-offset: 3px; }
 .tag {
   display: inline-flex; align-items: center; gap: 6px;
   font: 500 12px/18px var(--font-sans);
-  padding: 2px 10px; border-radius: 9999px;
+  padding: 2px 8px; border-radius: 6px;
   border: 1px solid var(--border); background: var(--bg-card-2); color: var(--text-secondary);
 }
 .tag-success { color: var(--success-fg); background: var(--success-bg); border-color: var(--success-border); }
@@ -261,32 +261,54 @@ a { text-underline-offset: 3px; }
 .liw-legend .nw { background: #fff; box-shadow: 0 0 4px rgba(103, 227, 249, .8); }
 .liw-legend .ah { background: rgba(255, 255, 255, .16); }
 
-/* ---------- Resume ---------- */
-.resume-head { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
-.resume-head img { width: 96px; height: 96px; border-radius: 20px; object-fit: cover; border: 1px solid var(--border-strong); }
-.resume-head h1 { font-size: 40px; line-height: 48px; margin: 0; }
-.r-section + .r-section { margin-top: 32px; }
-.r-heading {
-  display: flex; align-items: center; gap: 8px;
-  font: 600 12px/18px var(--font-sans); letter-spacing: .14em; text-transform: uppercase;
-  color: var(--text-tertiary);
-  padding-bottom: 12px; margin-bottom: 4px; border-bottom: 1px solid var(--border);
+/* ---------- Resume (hierarchy mirrors my PDF resume) ---------- */
+:root, [data-bs-theme="dark"] {
+  --r-title: #F6F7FB;           /* job titles (PDF: navy bold) */
+  --r-org: #6BA6FF;             /* companies, skill groups, achievements (PDF: bright blue) */
+  --r-meta: #8E90A2;            /* dates + locations (PDF: gray) */
+  --r-body: #C9CCD8;            /* bullets (PDF: serif body) */
+  --r-rule: rgba(255, 255, 255, .22);
+  --ri-blue: #6BA6FF; --ri-navy: #DCE6FA; --ri-ring: #8E90A2; --ri-inner: #14141C; --ri-circle: #798088;
 }
-.job { padding: 20px 0; }
+[data-bs-theme="light"] {
+  --r-title: #093181; --r-org: #1382F2; --r-meta: #626A73; --r-body: #2A323F; --r-rule: #3B4550;
+  --ri-blue: #0C7DED; --ri-navy: #042057; --ri-ring: #2A343F; --ri-inner: #EEEFF0; --ri-circle: #798088;
+}
+.serif { font-family: "Lora", Georgia, serif; }
+.resume-head { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.resume-head img { width: 104px; height: 104px; border-radius: 9999px; object-fit: cover; border: 3px solid var(--r-org); padding: 3px; background: var(--bg-card); }
+.resume-head h1 { font-size: 44px; line-height: 52px; margin: 0; }
+.resume-role { font: 700 20px/28px var(--font-display); color: var(--r-org); letter-spacing: -.01em; margin: 2px 0 0; }
+.r-section + .r-section { margin-top: 40px; }
+.r-heading {
+  font: 700 15px/22px var(--font-display); letter-spacing: .08em; text-transform: uppercase;
+  color: var(--text-primary); padding-bottom: 8px; margin-bottom: 8px; border-bottom: 2px solid var(--r-rule);
+}
+.job { padding: 16px 0; }
 .job + .job { border-top: 1px solid var(--border); }
-.job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; }
-.job-title { font: 600 17px/26px var(--font-sans); color: var(--text-primary); margin: 0; }
-.job-org { font: 500 15px/22px var(--font-sans); color: var(--text-secondary); }
-.job-date { font: 500 13px/20px var(--font-sans); color: var(--text-tertiary); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.job ul { margin: 12px 0 0; padding-left: 20px; }
-.job li { margin-bottom: 6px; color: var(--text-secondary); }
-.job li::marker { color: var(--text-tertiary); }
-.side-item { padding: 16px 0; }
+.job-title { font: 700 18px/26px var(--font-display); color: var(--r-title); letter-spacing: -.015em; margin: 0; }
+.job-org { font: 600 15px/22px var(--font-sans); color: var(--r-org); }
+.job-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 4px; font: 600 13px/20px var(--font-sans); color: var(--r-meta); font-variant-numeric: tabular-nums; }
+.job-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.ri-meta { flex: none; color: var(--r-meta); }
+.job ul, .side-item ul { margin: 10px 0 0; padding-left: 20px; font: 500 15px/24px "Lora", Georgia, serif; color: var(--r-body); }
+.job li, .side-item li { margin-bottom: 4px; }
+.job li::marker, .side-item li::marker { color: var(--r-meta); }
+.side-item { padding: 14px 0; }
 .side-item + .side-item { border-top: 1px solid var(--border); }
-.side-item .job-title { font-size: 16px; line-height: 24px; }
-.side-item p { margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--text-tertiary); }
-.skill-group + .skill-group { margin-top: 16px; }
-.skill-label { font: 600 14px/20px var(--font-sans); color: var(--text-primary); margin-bottom: 8px; }
+.lic { padding: 12px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.lic + .lic { border-top: 1px solid var(--border); }
+.lic .job-title { font-size: 16px; line-height: 24px; }
+.skill-group { margin-top: 12px; }
+.skill-label { font: 600 15px/22px var(--font-sans); color: var(--r-org); margin-bottom: 8px; }
+.pill-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { font: 600 14px/20px "Lora", Georgia, serif; color: var(--r-title); padding: 3px 9px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-card-2); }
+.ach { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; }
+.ri-badge { flex: none; margin-top: 1px; }
+.ach-title { font: 600 15px/22px var(--font-sans); color: var(--r-org); }
+.ach-org { font: 500 14px/20px "Lora", Georgia, serif; color: var(--r-body); }
+.interests { list-style: none; margin: 8px 0 0; padding: 0; }
+.interests li { display: flex; align-items: center; gap: 12px; padding: 6px 0; font: 600 15px/22px var(--font-sans); color: var(--r-title); }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--border); padding: 32px 0 48px; font-size: 14px; color: var(--text-tertiary); }
