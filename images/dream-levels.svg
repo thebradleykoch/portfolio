@@ -30,11 +30,11 @@
 <text x="232" y="391" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Snow fortress · Eames's dream</text>
 <text x="748" y="381" text-anchor="end" fill="#8E7CF2" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">10 years</text>
 <path d="M236 408 V418 H288" fill="none" stroke="#5B6786" stroke-width="2" stroke-linecap="round"/>
-<rect x="264" y="420" width="560" height="60" rx="12" fill="#F5B544" fill-opacity="0.12" stroke="#F5B544" stroke-opacity="0.55"/>
-<rect x="264" y="420" width="6" height="60" rx="3" fill="#F5B544"/>
+<rect x="264" y="420" width="560" height="60" rx="12" fill="#A48AFB" fill-opacity="0.12" stroke="#A48AFB" stroke-opacity="0.55"/>
+<rect x="264" y="420" width="6" height="60" rx="3" fill="#A48AFB"/>
 <text x="288" y="446" fill="#F3F5FB" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Limbo</text>
 <text x="288" y="467" fill="#AEB8D0" font-family="Helvetica, Arial, sans-serif" font-size="14">Unbuilt dream space</text>
-<text x="804" y="457" text-anchor="end" fill="#F5B544" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Decades</text>
+<text x="804" y="457" text-anchor="end" fill="#A48AFB" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Decades</text>
 <g transform="translate(790 120)"><ellipse cx="0" cy="250" rx="34" ry="7" fill="#000" opacity=".45"/><path d="M0 248 L-30 196 Q0 176 30 196 Z" fill="#C9D3E6"/><path d="M-30 196 Q0 176 30 196 Q0 214 -30 196Z" fill="#E9EEF7"/><rect x="-3" y="160" width="6" height="30" rx="3" fill="#C9D3E6"/></g>
 <text x="40" y="496" fill="#6D7894" font-family="Helvetica, Arial, sans-serif" font-size="12">Diagram by Bradley Koch · times from the film</text>
 </svg>
